@@ -15,7 +15,7 @@ DOWNLOADS_DIR = os.path.join(os.path.expanduser("~"), "Downloads")
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("YouTube Info Viewer")
+        self.setWindowTitle("YouTube Downloader")
         self.setFixedSize(600, 500)
         self._thread = None
         self._dl_thread = None
